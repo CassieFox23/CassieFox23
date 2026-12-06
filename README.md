@@ -6,12 +6,13 @@ I find bugs in reverse-engineering tools by running them for real on one Linux b
 
 I pick what gets tested, steer the work, and read every result before it goes up. [Claude Code](https://github.com/anthropics/claude-code) does the hands-on part: it runs the tests, reads the binaries and drafts the write-ups. Every post says so in its footer.
 
-I keep a fork of each project I test, so most repos here are forks. Four are my own.
+I fork most projects I test, so most repos here are forks. Five are my own.
 
 ### My own
 
 - [a10e-firmware](https://github.com/CassieFox23/a10e-firmware) (GPL-3.0): Why my locked Galaxy A10e won't take LineageOS. It's my phone, and I asked the questions. Claude read the stock firmware. Scripts and a full write-up, plus [a short version on REA's Discussions](https://github.com/morluto/rea/discussions/7872).
 - [tab-a8-firmware](https://github.com/CassieFox23/tab-a8-firmware) (GPL-3.0): The same questions for my Galaxy Tab A8, the tablet that did take LineageOS. A static read of its stock firmware, side by side with the A10e.
+- [entune3-headunits](https://github.com/CassieFox23/entune3-headunits) (GPL-3.0): Notes on Toyota's Entune 3.0 head units: which one a car has, how it gets updated, and what runs inside. Every claim links to its source. Notes only, no firmware or Toyota code.
 - [rea-board](https://github.com/CassieFox23/rea-board) (GPL-3.0): [A board](https://cassiefox23.github.io/rea-board/) of REA's open PRs and issues, sorted by the help each one needs. A script builds it every 3 hours, from public data only.
 - [furbish](https://github.com/CassieFox23/furbish) (GPL-3.0): Checks a GitHub PR or issue draft before it's posted, and makes the safe fixes. It never goes online. Every GitHub post of mine goes through it first.
 
@@ -20,7 +21,7 @@ I keep a fork of each project I test, so most repos here are forks. Four are my 
 **[REA](https://github.com/morluto/rea)** (MIT): Reverse engineering with AI agents.
 - Linux tests and code reviews on [216 PRs](https://github.com/morluto/rea/pulls?q=is%3Apr+reviewed-by%3ACassieFox23+-author%3ACassieFox23)
 - [35 issues filed](https://github.com/morluto/rea/issues?q=is%3Aissue+author%3ACassieFox23), 25 of them bugs
-- [6 of my own PRs merged](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3ACassieFox23+is%3Amerged), all small
+- [9 of my own PRs merged](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3ACassieFox23+is%3Amerged)
 
 **[rsleigh](https://github.com/ShaneBreazeale/rsleigh)** (Apache-2.0): A decompiler workbench in Rust.
 - [Made its output the same every run](https://github.com/ShaneBreazeale/rsleigh/pull/8)
@@ -46,13 +47,14 @@ I keep a fork of each project I test, so most repos here are forks. Four are my 
 **[Pyrovue Runner](https://github.com/pyroenv/pyrovue-runner)** (MIT): Runs a Git repo with one command, in a throwaway Docker box.
 - [1 bug report](https://github.com/pyroenv/pyrovue-runner/issues/1): the box image couldn't build, because a folder it copies wasn't in the repo. Fixed
 
-Counts as of 26 Nov 2026.
+Counts as of 6 Dec 2026.
 
 ### Also forked
 
 - [audio.cpp](https://github.com/0xShug0/audio.cpp) (Apache-2.0): Speech and audio models in pure C++. Forked to test on Linux.
 - [abtop](https://github.com/graykode/abtop) (MIT): A monitor for AI coding agents.
 - [lot-map](https://github.com/alexeyw/lot-map) (MIT): A live map of what Claude Code is doing.
+- [open-mechanic](https://github.com/speed785/open-mechanic) (MIT): Car diagnostics from an OBD-II reader, with Claude explaining the fault codes. [My fork](https://github.com/CassieFox23/open-mechanic) gathers fixes on a `maintained` branch: Bluetooth readers, a local model option and an offline mode.
 
 Forks I'm trying out. Nothing from me has gone upstream in these yet.
 
@@ -63,7 +65,7 @@ Forks I'm trying out. Nothing from me has gone upstream in these yet.
 3. The result goes on the PR as a comment or a review: what ran, with exit codes, what didn't, and the box it ran on.
 4. Every post ends with a footer saying what the AI did and that I OK'd it.
 
-By 26 Nov 2026 I had commented on [662 PRs](https://github.com/morluto/rea/pulls?q=is%3Apr+commenter%3ACassieFox23+-author%3ACassieFox23) on REA. [225 have merged](https://github.com/morluto/rea/pulls?q=is%3Apr+commenter%3ACassieFox23+-author%3ACassieFox23+is%3Amerged), and [132 are still open](https://github.com/morluto/rea/pulls?q=is%3Apr+commenter%3ACassieFox23+-author%3ACassieFox23+is%3Aopen).
+By 6 Dec 2026 I had commented on [670 PRs](https://github.com/morluto/rea/pulls?q=is%3Apr+commenter%3ACassieFox23+-author%3ACassieFox23) on REA. [235 have merged](https://github.com/morluto/rea/pulls?q=is%3Apr+commenter%3ACassieFox23+-author%3ACassieFox23+is%3Amerged), and [124 are still open](https://github.com/morluto/rea/pulls?q=is%3Apr+commenter%3ACassieFox23+-author%3ACassieFox23+is%3Aopen).
 
 ### Code reviews
 
